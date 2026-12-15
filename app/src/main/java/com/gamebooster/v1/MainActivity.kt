@@ -347,5 +347,5 @@ class MainActivity : Activity() {
             c.addView(btn("🚀  FPS BOOST", col(0x00E5FF), col(0x2962FF), 64) { boostAll() })
             c.addView(h("Профили"))
             c.addView(rowOf(small("🔥 Игра", col(0xF97316), col(0xDC2626)) { boostAll() },
-                small("⚖ Баланс", col(0x0EA5E9), col(0x2563EB)) { resetAll() },
+                small("⚖ Баланс", col(0x0EA5E9), col(0x2563EB)) { resetAll() }))
           
